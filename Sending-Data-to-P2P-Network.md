@@ -1,4 +1,12 @@
+## Introduction
 
+To send the sensory data to the p2p network in WebSocket, use the URI ```ws://[ip_address:port]/object/[name]/send``` in which you must specify the IP address, port and user-defined object name. For example, there is one peer node running at the address ```192.168.1.2:8001``` within the p2p network. 
+
+```
+ws://192.168.1.2:8001/object/frontdoor/send
+```
+
+## Example
 
 ```
 var WebSocketClient = require('websocket').client;
@@ -33,5 +41,5 @@ client.on('connect', function(connection) {
     sendNumber();
 });
 
-client.connect('ws://localhost:8000/object/d51931b3/send', '');
+client.connect('ws://192.168.1.2:8001/object/frontdoor/send', '');
 ```
