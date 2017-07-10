@@ -8,6 +8,8 @@ ws://192.168.1.2:8001/object/frontdoor/send
 
 ## Example
 
+The following example periodically sends simulated temperature data to the p2p network. The node which received the sensory data will forward the data over the p2p network by using the Chord algorithm. The success, the processing node of the data, will store the data in the *blockchain*.
+
 ```
 var WebSocketClient = require('websocket').client;
 
